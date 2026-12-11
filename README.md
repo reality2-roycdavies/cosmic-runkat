@@ -37,7 +37,7 @@ A cute running cat CPU indicator for the [COSMIC desktop environment](https://sy
 
 #### Prerequisites
 
-- [Rust](https://rustup.rs/) toolchain (1.75+)
+- [Rust](https://rustup.rs/) toolchain (1.93+)
 - [just](https://github.com/casey/just) command runner
 - System libraries:
 

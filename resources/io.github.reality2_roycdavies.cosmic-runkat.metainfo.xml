@@ -75,6 +75,14 @@
   <content_rating type="oars-1.1" />
 
   <releases>
+    <release version="2.1.2" date="2026-12-12">
+      <description>
+        <p>Maintenance release:</p>
+        <ul>
+          <li>Updated to the current libcosmic</li>
+        </ul>
+      </description>
+    </release>
     <release version="2.1.0" date="2026-02-06">
       <description>
         <p>Code quality and documentation improvements — no functional changes.</p>
