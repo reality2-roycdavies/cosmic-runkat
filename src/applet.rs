@@ -72,7 +72,7 @@ pub enum Message {
 
     /// Wraps a surface action (create popup / destroy popup) so the COSMIC
     /// runtime can process it.
-    Surface(cosmic::surface::Action),
+    Surface(cosmic::surface::Action<Message>),
 
     /// User clicked the "Settings" button in the popup.
     OpenSettings,
@@ -452,9 +452,7 @@ impl cosmic::Application for RunkatApplet {
 
             Message::Surface(action) => {
                 // Forward surface actions (popup create/destroy) to the COSMIC runtime
-                return cosmic::task::message(cosmic::Action::Cosmic(
-                    cosmic::app::Action::Surface(action),
-                ));
+                return cosmic::task::message(cosmic::Action::Surface(action));
             }
 
             // ---------------------------------------------------------------
