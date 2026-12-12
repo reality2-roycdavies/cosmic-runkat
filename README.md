@@ -3,7 +3,7 @@
 A cute running cat CPU indicator for the [COSMIC desktop environment](https://system76.com/cosmic) on Linux. Inspired by [RunCat](https://github.com/Kyome22/RunCat_for_windows) by Kyome22.
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
-![Rust](https://img.shields.io/badge/rust-2021-orange.svg)
+![Rust](https://img.shields.io/badge/rust-1.93%2B-orange.svg)
 ![COSMIC](https://img.shields.io/badge/desktop-COSMIC-purple.svg)
 
 ## Screenshots
@@ -17,9 +17,8 @@ A cute running cat CPU indicator for the [COSMIC desktop environment](https://sy
 **CPU Temperature**
 ![CPU Temperature](screenshots/Screenshot_2026-02-06_20-49-27.png)
 
-**RunKat settings in cosmic-applet-settings hub**
-![RunKat settings in cosmic-applet-settings hub](screenshots/settings-inline.png)
-*RunKat settings in the cosmic-applet-settings hub*
+![RunKat settings in COSMIC Extras](screenshots/settings-inline.png)
+*RunKat settings in COSMIC Extras*
 
 ## Features
 
@@ -169,11 +168,11 @@ MIT License - See [LICENSE](LICENSE) for details.
 
 ## Related COSMIC Applets
 
-This is part of a suite of custom applets for the COSMIC desktop, configurable via the [unified settings app](https://github.com/reality2-roycdavies/cosmic-applet-settings):
+These applets can share one settings window through [COSMIC Extras](https://github.com/reality2-roycdavies/cosmic-applet-settings).
 
 | Applet | Description |
 |--------|-------------|
-| **[cosmic-applet-settings](https://github.com/reality2-roycdavies/cosmic-applet-settings)** | Unified settings app for the applet suite |
+| **[COSMIC Extras](https://github.com/reality2-roycdavies/cosmic-applet-settings)** | Settings for community applets |
 | **[cosmic-bing-wallpaper](https://github.com/reality2-roycdavies/cosmic-bing-wallpaper)** | Daily Bing wallpaper manager with auto-update |
 | **[cosmic-pie-menu](https://github.com/reality2-roycdavies/cosmic-pie-menu)** | Radial/pie menu app launcher with gesture support |
 | **[cosmic-tailscale](https://github.com/reality2-roycdavies/cosmic-tailscale)** | Tailscale VPN status and control applet |
